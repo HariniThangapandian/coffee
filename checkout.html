@@ -1,0 +1,50 @@
+<!-- =================Protect ORDER pages==================== -->
+
+<script>
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="checkout-container">
+    <h1>Checkout</h1>
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Quantity</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items">
+        <tr>
+          <td>Product A</td>
+          <td><input type="number" value="1" min="1" class="qty"></td>
+          <td class="price">50</td>
+        </tr>
+        <tr>
+          <td>Product B</td>
+          <td><input type="number" value="2" min="1" class="qty"></td>
+          <td class="price">30</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="total">
+      Total: $<span id="total-price">0</span>
+    </div>
+    <button class="checkout-btn">Place Order</button>
+  </div>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

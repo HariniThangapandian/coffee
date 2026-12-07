@@ -1,0 +1,112 @@
+<!--======================= protected==================================== -->
+
+<script>
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+
+
+<!-- ================login===================== -->
+
+<script>
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CoffeeHub Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+
+<script>
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+  <!-- same header code here -->
+   <button onclick="logout()">Logout</button>
+
+</header>
+
+<section class="dashboard">
+
+  <div class="dashboard-header">
+    <h1>Welcome Back ☕</h1>
+    <h2>Welcome, <span id="userName"></span></h2>
+
+    <div class="dashboard-actions">
+      <a href="order.html" class="action-btn">☕ Order Coffee</a>
+      <a href="order-history.html" class="action-btn">📜 Order History</a>
+      <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+  </div>
+
+  <div class="dashboard-grid">
+    <!-- your cards stay same -->
+  </div>
+
+</section>
+
+
+
+ <div class="dashboard-grid">
+
+  <div class="card">
+    <h3>☕ Order Ahead</h3>
+    <p>Pre-order your favorite drinks and pick up without waiting.</p>
+    <button>Order Now</button>
+  </div>
+
+  <div class="card">
+    <h3>⭐ Rewards</h3>
+    <p>You have <strong>120</strong> reward points.</p>
+    <button>Earn More</button>
+  </div>
+
+  <div class="card">
+    <h3>💳 Gift Card</h3>
+    <p>Balance: ₹500</p>
+    <button>Reload</button>
+  </div>
+
+</div>
+
+</section>
+
+<script src="js/menu.js"></script>
+<script src="js/dashboard.js"></script>
+
+
+
+
+<!-- =================update pages==================== -->
+ <p>You have <strong id="points">0</strong> reward points.</p>
+<p>Balance: ₹<span id="balance">0</span></p>
+
+
+
+
+
+
+
+
+
+</body>
+</html>

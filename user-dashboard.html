@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="img/logofav.png" type="image/png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> User </title>
+    <link rel="stylesheet" href="css/user-dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="mobile-header">
+        <div class="logo">Coffee<span>Hub</span></div>
+        <button id="menuToggle" class="hamburger-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">CoffeeHub</div>
+    <nav class="nav-menu">
+        <a href="#" class="nav-item active"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="#" class="nav-item"><i class="fas fa-shopping-cart"></i> My Orders</a>
+        <a href="#" class="nav-item"><i class="fas fa-heart"></i> Favorites</a>
+        <a href="#" class="nav-item"><i class="fas fa-wallet"></i> Wallet</a>
+        <a href="#" class="nav-item"><i class="fas fa-envelope"></i> Messages</a>
+        <a href="#" class="nav-item"><i class="fas fa-user-cog"></i> Settings</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i> Dark Mode</button>
+        <a href="index.html" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </a>
+    </div>
+</aside>
+        <main class="main-content">
+            <header class="content-header">
+                <h1>Welcome, Coffee Lover! ☕</h1>
+                <p>Check your latest updates and coffee stats.</p>
+            </header>
+
+            <div class="dashboard-grid">
+                <section class="card animate-fade">
+                    <h3><i class="fas fa-mug-hot"></i> Current Order</h3>
+                    <div class="order-status">
+                        <p>Preparing your Latte...</p>
+                        <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+                    </div>
+                </section>
+
+                <section class="card animate-fade delay-1">
+                    <h3><i class="fas fa-award"></i> Rewards</h3>
+                    <div class="rewards-info">
+                        <span class="pts">850</span>
+                        <p>Points Earned</p>
+                        <small>150 points left for a free muffin!</small>
+                    </div>
+                </section>
+
+                <section class="card animate-fade delay-2">
+                    <h3><i class="fas fa-chart-line"></i> Monthly Spending</h3>
+                    <div class="placeholder-chart">
+                        <div class="bar" style="height: 40%;"></div>
+                        <div class="bar" style="height: 60%;"></div>
+                        <div class="bar" style="height: 90%;"></div>
+                        <div class="bar" style="height: 50%;"></div>
+                    </div>
+                </section>
+
+                <section class="card animate-fade delay-3">
+                    <h3><i class="fas fa-leaf"></i> Bean Stock</h3>
+                    <p>Your favorite <strong>Arabica Dark Roast</strong> is back in stock!</p>
+                    <button class="action-btn">Order Now</button>
+                </section>
+
+                <section class="card animate-fade delay-4">
+                    <h3><i class="fas fa-history"></i> Recent History</h3>
+                    <ul class="history-list">
+                        <li><span>Cappuccino</span> <strong>$4.50</strong></li>
+                        <li><span>Espresso</span> <strong>$3.00</strong></li>
+                    </ul>
+                </section>
+
+                <section class="card animate-fade delay-5 promo-card">
+                    <h3><i class="fas fa-percentage"></i> Member Deals</h3>
+                    <p>Buy 1 Get 1 Free on all Cold Brews this Friday!</p>
+                </section>
+<section class="card animate-fade delay-6">
+    <h3><i class="fas fa-calendar-check"></i> My Subscription</h3>
+    <p>Status: <span class="badge active-badge">Active</span></p>
+    <p>Next delivery: <strong>Feb 20th</strong></p>
+    <small>Whole Bean - 500g Arabica</small>
+</section>
+
+<section class="card animate-fade delay-7">
+    <h3><i class="fas fa-redo"></i> Quick Reorder</h3>
+    <div class="reorder-item">
+        <p>Large Flat White</p>
+        <button class="action-btn sm">Order Now</button>
+    </div>
+</section>
+
+<section class="card animate-fade delay-8">
+    <h3><i class="fas fa-medal"></i> Badges</h3>
+    <div class="badge-row">
+        <i class="fas fa-seedling" title="Eco Friendly"></i>
+        <i class="fas fa-bolt" title="Early Bird"></i>
+        <i class="fas fa-coffee" title="Coffee Connoisseur"></i>
+    </div>
+</section>
+
+<section class="card animate-fade delay-9 promo-card-blue">
+    <h3><i class="fas fa-users"></i> Refer & Earn</h3>
+    <p>Invite a friend and you both get a <strong>$5 credit</strong>.</p>
+    <input type="text" value="COFFEE-FRIEND-2026" readonly class="referral-input">
+</section>
+
+<section class="card animate-fade delay-10">
+    <h3><i class="fas fa-headset"></i> Support</h3>
+    <p>Need help with an order?</p>
+    <a href="#" class="support-link">Chat with a Barista</a>
+</section>
+
+
+
+            </div>
+        </main>
+    </div>
+<script>
+    // Sidebar Toggle
+  const sidebarToggle = document.getElementById('menuToggle'); // correct ID
+sidebarToggle.addEventListener('click', () => {
+  sidebar.classList.toggle('active'); // match CSS class for mobile
+});
+
+  // Dark Theme Toggle
+  const themeToggle = document.getElementById('themeToggle');
+  themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-theme');
+    const icon = themeToggle.querySelector('i');
+    icon.classList.toggle('fa-moon');
+    icon.classList.toggle('fa-sun');
+  });
+</script>
+
+    <script src="js/user-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="img/logofav.png" type="image/png">
+    <meta charset="UTF-8">
+   
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div class="nav-container">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="index.html">Coffee<span>Hub</span></a>
+    </div>
+
+    <!-- NAV -->
+    <nav class="navbar" id="navbar">
+      <ul class="nav-menu">
+
+        <li class="dropdown">
+          <a href="#">Home</a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html"class="active">Home One</a></li>
+            <li><a href="home-alt.html">Home Two</a></li>
+          </ul>
+        </li>
+
+        <li><a href="about.html">About</a></li>
+
+
+
+<li class="dropdown">
+          <a href="#">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="services.html">Service</a></li>
+            <li><a href="service-details.html">Services-details</a></li>
+          </ul>
+        </li>
+
+<li class="dropdown">
+          <a href="#">Blog</a>
+          <ul class="dropdown-menu">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog-details</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Dashboard</a>
+          <ul class="dropdown-menu">
+            <li><a href="user-dashboard.html">User</a></li>
+            <li><a href="admin-dashboard.html">Admin</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="contact.html">Contact</a></li>
+
+        <!-- BUTTON -->
+        <li>
+          <a href="login.html" class="nav-btn">Login</a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+<script>
+const hamburger = document.getElementById("hamburger");
+const navbar = document.querySelector(".navbar");
+
+hamburger.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+
+document.querySelectorAll(".dropdown > a").forEach(item => {
+
+    item.addEventListener("click", function(e){
+
+        if(window.innerWidth <= 768){
+            e.preventDefault();
+            this.parentElement.classList.toggle("active");
+        }
+
+    });
+
+});
+
+</script>
+
+
+    
+
+
+
+<!-- ===================== -->
+<section class="banner-section">
+    <video autoplay muted loop playsinline class="banner-bg-video">
+        <source src="https://www.amayatheme.redsun.design/roastery/wp-content/uploads/sites/2/2021/02/amaya-video-1-xs.mp4" type="video/mp4">
+    </video>
+
+    <div class="banner-overlay">
+        <div class="banner-vertical-text">BECOME A PARTNER</div>
+
+        <div class="banner-main-text">
+            <span class="banner-subtitle">PERSONALIZED TO YOUR SPECIFIC NEEDS</span>
+            <h1 class="banner-title">Explore Wholesale</h1>
+            <div class="banner-hr"></div>
+            <p class="banner-description">We help build coffee programs to grow.</p>
+            <a href="#" class="banner-btn">SEND INQUIRY</a>
+        </div>
+    </div>
+</section>
+
+<!-- =============================icons================================ -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<section class="coffee-features">
+  <div class="features-wrapper">
+    
+    <div class="feature-card">
+      <div class="icon-box">
+        <i class="fa-solid fa-seedling"></i>
+      </div>
+      <div class="feature-text">
+        <h3>High Quality Coffee</h3>
+        <p>Our coffees are carefully selected for quality, flavor, and social impact.</p>
+        <a href="#" class="learn-more">LEARN MORE</a>
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon-box">
+        <i class="fa-solid fa-shop"></i>
+      </div>
+      <div class="feature-text">
+        <h3>Barista Coffee Shops</h3>
+        <p>Our coffees are carefully selected for quality, flavor, and social impact.</p>
+        <a href="#" class="learn-more">LEARN MORE</a>
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon-box">
+        <i class="fa-solid fa-mug-hot"></i>
+      </div>
+      <div class="feature-text">
+        <h3>Shop Coffee Online</h3>
+        <p>Our coffees are carefully selected for quality, flavor, and social impact.</p>
+        <a href="#" class="learn-more">LEARN MORE</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- ==========================image3 sec================================ -->
+ <section class="about-us-section">
+    <div class="about-container">
+        
+        <div class="about-image-wrapper">
+            <img src="img/latte-art-01.jpeg" alt="Enjoying Coffee" class="reveal-image">
+        </div>
+
+        <div class="about-content">
+            <h2 class="animate-text">We believe this is the best coffee in New York. Try it for yourself</h2>
+            <p class="animate-text delay-1">Our roasts feature multiple underlying notes. We believe the unexpected can happen when good design and great coffee come together.</p>
+            
+            <div class="features-grid animate-text delay-2">
+                <div class="feature-item">
+                    <span class="check-icon">✔</span> Drink a premium coffee
+                </div>
+                <div class="feature-item">
+                    <span class="check-icon">✔</span> Direct trade coffee
+                </div>
+                <div class="feature-item">
+                    <span class="check-icon">✔</span> Shop organic products
+                </div>
+                <div class="feature-item">
+                    <span class="check-icon">✔</span> Drink a premium coffee
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="decor-circle circle-left"></div>
+    <div class="decor-circle circle-right"></div>
+</section>
+
+
+
+
+
+<!-- ========================3 sec================================== -->
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<section class="booking-section">
+  <div class="booking-header">
+    <h2>COFFEE BUILD YOUR BASE.</h2>
+    <div class="header-line"></div>
+  </div>
+
+  <div class="reservation-inline">
+    <div class="input-item">
+      <input type="text" value="1 Person" readonly>
+      <i class="fa-solid fa-users"></i>
+    </div>
+    
+    <span class="divider-text">FOR</span>
+    
+    <div class="input-item">
+      <input type="text" value="01.29.2026" readonly>
+      <i class="fa-solid fa-calendar-days"></i>
+    </div>
+    
+    <span class="divider-text">AT</span>
+    
+    <div class="input-item">
+      <input type="text" value="7:00 pm" readonly>
+      <i class="fa-solid fa-clock"></i>
+    </div>
+    
+    <button class="book-btn">BOOK A TABLE</button>
+  </div>
+
+
+
+
+  <div class="features-grid">
+        <div class="feature-card fade-in">
+            <div class="feature-img">
+                <img src="img/espresso-03.jpeg" alt="Beautiful Place">
+            </div>
+            <div class="feature-info">
+                <span class="number">01</span>
+                <h3>BEAUTIFUL PLACE</h3>
+                <p>Alienum phaedrum torquatos nec eu, vis detraxit periculis ex, nihil expetendis in mei.</p>
+                <a href="#" class="read-more">READ MORE →</a>
+            </div>
+        </div>
+        <div class="feature-card fade-in">
+            <div class="feature-img">
+                <img src="img/dalgona-coffee-in-glass-cup-2WAC52D.jpeg" alt="Feel the Coffee">
+            </div>
+            <div class="feature-info">
+                <span class="number">02</span>
+                <h3>FEEL THE COFFEE</h3>
+                <p>Alienum phaedrum torquatos nec eu, vis detraxit periculis ex, nihil expetendis in mei.</p>
+                <a href="#" class="read-more">READ MORE →</a>
+            </div>
+        </div>
+        <div class="feature-card fade-in">
+            <div class="feature-img">
+                <img src="img/latte-art-01.jpeg" alt="Full Taste">
+            </div>
+            <div class="feature-info">
+                <span class="number">03</span>
+                <h3>FULL TASTE</h3>
+                <p>Alienum phaedrum torquatos nec eu, vis detraxit periculis ex, nihil expetendis in mei.</p>
+                <a href="#" class="read-more">READ MORE →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================cards=========================== -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<section class="featured-section">
+    <div class="section-header">
+        <p class="eyebrow">Check out our selection of featured coffees and products</p>
+        <h2>Here you can buy our featured products</h2>
+        <div class="header-divider">
+            <span class="line"></span>
+            <i class="fa-solid fa-mug-hot"></i>
+            <span class="line"></span>
+        </div>
+    </div>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="image-container">
+                <img src="img/pro3.jpeg" alt="Caramel Macchiato">
+                <div class="hover-overlay">
+                    <button title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button title="Add to Cart"><i class="fa-solid fa-cart-shopping"></i></button>
+                    <button title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Caramel Macchiato</h3>
+                <p class="price">£8.00</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="image-container">
+                <img src="img/pro1.jpeg" alt="Mocha">
+                <div class="hover-overlay">
+                    <button title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button title="Add to Cart"><i class="fa-solid fa-cart-shopping"></i></button>
+                    <button title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Mocha</h3>
+                <p class="price">£9.00</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="image-container">
+                <img src="img/pro2.jpeg" alt="French Vanilla">
+                <div class="hover-overlay">
+                    <button title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button title="Add to Cart"><i class="fa-solid fa-cart-shopping"></i></button>
+                    <button title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>French Vanilla</h3>
+                <p class="price">£9.00</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- =================================== -->
+
+
+<!-- =================================We offer=========== -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<section class="coffee-blends-section">
+    <div class="blends-header">
+        <h2>We offer a wide selection of blends<br>and beans to fill your cup</h2>
+        <div class="header-divider">
+            <span class="line"></span>
+            <i class="fa-solid fa-seedling"></i>
+            <span class="line"></span>
+        </div>
+    </div>
+
+    <div class="blends-container">
+        <div class="blends-text">
+            <h3>We offer premium espresso, coffee shop, bakery, lifestyle and much more</h3>
+            <p>Our roasts feature multiple underlying notes. We believe the unexpected can happen when good design and great coffee come together.</p>
+
+            <div class="skill-group">
+                <div class="skill-label">
+                    <span>Brazil</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <div class="skill-label">
+                    <span>Colombia</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <div class="skill-label">
+                    <span>Ethiopia</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+            </div>
+
+            <a href="#" class="btn-learn">Learn More</a>
+        </div>
+
+        <div class="blends-image">
+            <div class="image-wrapper">
+                <img src="img/dalgona-coffee-in-glass-cup-2WAC52D.jpeg" alt="Premium Coffee Bag">
+                <div class="img-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <i class="fa-solid fa-link"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =======================carousal=================== -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="products">
+  <h2>It is our pride to offer premium quality products from all over the world</h2>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" data-filter="all">All</button>
+    <button class="tab" data-filter="bakery">Bakery</button>
+    <button class="tab" data-filter="coffee">Coffee</button>
+    <button class="tab" data-filter="sweets">Sweets</button>
+    <button class="tab" data-filter="tea">Tea</button>
+  </div>
+
+  <!-- Carousel -->
+  <div class="carousel">
+    <div class="carousel-track">
+
+      <div class="product coffee">
+        <img src="img/pro1.jpeg" alt="">
+        <h4>Mocha Frappé</h4>
+        <p class="price">£10.00</p>
+        <a href="#">Purchase Now</a>
+      </div>
+
+      <div class="product coffee">
+        <img src="img/pro2.jpeg" alt="">
+        <h4>Iced Coffee</h4>
+        <p class="price">£8.00</p>
+        <a href="#">Purchase Now</a>
+      </div>
+
+      <div class="product sweets">
+        <img src="img/pro3.jpeg" alt="">
+        <h4>Mango Smoothie</h4>
+        <p class="price">£12.00</p>
+        <a href="#">Purchase Now</a>
+      </div>
+
+      <div class="product bakery">
+        <img src="img/product-image-2-768x768.jpeg" alt="">
+        <h4>Croissant</h4>
+        <p class="price">£5.00</p>
+        <a href="#">Purchase Now</a>
+      </div>
+
+      <div class="product bakery">
+        <img src="img/product-image-4-768x768.jpeg" alt="">
+        <h4>Croissant</h4>
+        <p class="price">£5.00</p>
+        <a href="#">Purchase Now</a>
+      </div>
+
+      <div class="product tea">
+        <img src="img/product-image-3-633x633.jpeg" alt="">
+        <h4>Green Tea</h4>
+        <p class="price">£6.00</p>
+        <a href="#">Purchase Now</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===========================footer===================== -->
+
+<!-- ===========================footer===================== -->
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3>OPENING HOURS</h3>
+            <ul class="hours-list">
+                <li><span>MONDAY</span> <span class="closed">CLOSED</span></li>
+                <li><span>TUESDAY</span> <span>9:00 - 22:00</span></li>
+                <li><span>WEDNESDAY</span> <span>9:00 - 22:00</span></li>
+                <li><span>THURSDAY</span> <span>9:00 - 22:00</span></li>
+                <li><span>FRIDAY *</span> <span>9:00 - 1:00</span></li>
+                <li><span>SATURDAY *</span> <span>12:00 - 01:00</span></li>
+                <li><span>SUNDAY</span> <span>9:00 - 22:00</span></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>LATEST POSTS</h3>
+            <div class="footer-post">
+                <a href="#">EXPAND YOUR MIND, CHANGE EVERYTHING</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+            <div class="footer-post">
+                <a href="#">PLACES TO GET LOST</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+            <div class="footer-post">
+                <a href="#">LEWIS HOWES</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+            <div class="footer-post">
+                <a href="#">ELEVATE YOUR EXPECTATIONS</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>CONTACT US</h3>
+            <p class="contact-link">barista@qodeinteractive.com</p>
+            <p>1-444-123-4559</p>
+            <p>Raymond Boulevard 224, <br> New York</p>
+            
+            <h3 class="newsletter-title">THE LAST STANDARD POST</h3>
+            <div class="footer-newsletter">
+                <input type="email" placeholder="Your E-Mail">
+                <button type="submit">➤</button>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>OTHER LOCATIONS</h3>
+            <div class="location-item">
+                <h4>BARISTA COFFEE SHOP</h4>
+                <p>2606 Saints Alley <br> Tampa, FL 33602</p>
+            </div>
+            <div class="location-item">
+                <h4>BARISTA CAFE</h4>
+                <p>3497 Watson Street <br> Camden, NJ 08102</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="copyright">© Coffee Hub</div>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a> <a href="#"><i class="fa-brands fa-twitter"></i></a> <a href="#"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"><i class="fa-brands fa-linkedin-in"></i></a> <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>  </div>
+        <div class="date-stamp">2026 All Rights Reserved</div>
+    </div>
+
+
+</footer>
+
+
+
+
+
+<!-- ============================= -->
+<script src="js/script.js"></script>
+</body>
+</html>
+
+ 

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="img/logofav.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Admin </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="css/admin-dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+     <header class="mobile-header">
+        <div class="logo">Coffee<span>Hub</span></div>
+        <button id="menuToggle" class="hamburger-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">CoffeeHub</div>
+    <nav class="nav-menu">
+      <a href="#" class="nav-item active"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+      <a href="#" class="nav-item"><i class="fas fa-users"></i> Users</a>
+      <a href="#" class="nav-item"><i class="fas fa-boxes"></i> Inventory</a>
+      <a href="#" class="nav-item"><i class="fas fa-shopping-cart"></i> Orders</a>
+      <a href="#" class="nav-item"><i class="fas fa-bullhorn"></i> Promotions</a>
+      <a href="#" class="nav-item"><i class="fas fa-chart-line"></i> Analytics</a>
+      <a href="#" class="nav-item"><i class="fas fa-cog"></i> Settings</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <button id="darkModeToggle" class="dark-toggle">
+            <i class="fas fa-moon"></i> Dark Mode
+        </button>
+        <a href="index.html" class="logout-btn"><i class="fas fa-power-off"></i> Logout</a>
+    </div>
+</aside>
+
+<!-- Mobile header / hamburger -->
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="content-header">
+      <h1>Admin Dashboard</h1>
+      <p>Manage your coffee shop operations efficiently.</p>
+    </header>
+  
+
+    <div class="right-panel">
+
+      <!-- Section 1: Revenue Graph -->
+      <section class="card animate-fade delay-1">
+        <h3><i class="fas fa-chart-line"></i> Revenue</h3>
+        <canvas id="revenueChart" height="150"></canvas>
+      </section>
+
+      <!-- Section 2: Orders Today -->
+      <section class="card animate-slide-left delay-2">
+        <h3><i class="fas fa-shopping-cart"></i> Orders Today</h3>
+        <p>Completed: 120 | Pending: 15</p>
+      </section>
+
+      <!-- Section 3: Active Users -->
+      <section class="card animate-slide-right delay-3">
+        <h3><i class="fas fa-users"></i> Active Users</h3>
+        <p>Currently online: 450</p>
+      </section>
+
+      <!-- Section 4: Inventory Status -->
+      <section class="card animate-slide-up delay-4">
+        <h3><i class="fas fa-boxes"></i> Inventory Status</h3>
+        <p>Beans: 80% | Milk: 60% | Syrup: 40%</p>
+      </section>
+
+      <!-- Section 5: Promotions -->
+      <section class="card animate-fade delay-5">
+        <h3><i class="fas fa-bullhorn"></i> Active Promotions</h3>
+        <p>Buy 1 Get 1 Free on Cold Brews!</p>
+      </section>
+
+      <!-- Section 6: Recent Orders -->
+      <section class="card animate-slide-left delay-6">
+        <h3><i class="fas fa-history"></i> Recent Orders</h3>
+        <ul>
+          <li>Cappuccino - $4.50</li>
+          <li>Espresso - $3.00</li>
+          <li>Latte - $4.00</li>
+        </ul>
+      </section>
+
+      <!-- Section 7: Support Messages -->
+      <section class="card animate-slide-up delay-7">
+        <h3><i class="fas fa-headset"></i> Support Messages</h3>
+        <p>3 new messages</p>
+        <a href="#" class="support-link">View All</a>
+      </section>
+
+    </div>
+  </main>
+
+<!-- Scripts -->
+    <script>
+        const sidebarToggle = document.getElementById('menuToggle');
+const sidebar = document.querySelector('.sidebar');
+
+// Optional overlay
+let overlay = document.createElement('div');
+overlay.classList.add('overlay');
+document.body.appendChild(overlay);
+
+sidebarToggle.addEventListener('click', () => {
+  sidebar.classList.toggle('active');
+  overlay.classList.toggle('active');
+});
+
+// Close sidebar when clicking outside
+overlay.addEventListener('click', () => {
+  sidebar.classList.remove('active');
+  overlay.classList.remove('active');
+});
+
+        // Chart.js example (optional)
+        const ctx = document.getElementById('revenueChart')?.getContext('2d');
+        if(ctx) {
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                    datasets: [{
+                        label: 'Revenue ($)',
+                        data: [1200, 1500, 1100, 1800, 2000, 1700, 2200],
+                        backgroundColor: 'rgba(111,78,55,0.2)',
+                        borderColor: '#6F4E37',
+                        borderWidth: 2,
+                        tension: 0.3,
+                        fill: true
+                    }]
+                },
+                options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+            });
+        }
+    </script>
+    <script>
+        
+  const toggleBtn = document.getElementById('darkModeToggle');
+
+  toggleBtn.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode'); // toggle dark mode
+
+    // Change icon & text dynamically
+    if(document.body.classList.contains('dark-mode')) {
+      toggleBtn.innerHTML = '<i class="fas fa-sun"></i> Light Mode';
+    } else {
+      toggleBtn.innerHTML = '<i class="fas fa-moon"></i> Dark Mode';
+    }
+  });
+</script>
+    </script>
+</body>
+</html>

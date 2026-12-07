@@ -1,0 +1,39 @@
+<!-- =================Protect ORDER pages==================== -->
+
+<script>
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+<!-- ===========order======================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="img/fav.png" type="image/png">
+  <meta charset="UTF-8">
+  <title>Order Coffee</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+
+  <script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+<body>
+
+<h2>Order Your Coffee ☕</h2>
+
+<button onclick="orderCoffee('Cappuccino', 120)">Cappuccino ₹120</button>
+<button onclick="orderCoffee('Latte', 150)">Latte ₹150</button>
+<button onclick="orderCoffee('Espresso', 100)">Espresso ₹100</button>
+
+<br><br>
+<a href="order-history.html">View Order History</a>
+
+<script src="js/order.js"></script>
+</body>
+</html>

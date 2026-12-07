@@ -1,0 +1,97 @@
+/* ============Signup===== */
+/* Reset and body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #a64b2a, #f5e0c3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.signup-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* Card */
+.signup-card {
+  background: #fff3e6;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Header */
+.signup-header h2 {
+  font-family: 'Playfair Display', serif;
+  color: #6b3e26;
+  margin-bottom: 5px;
+}
+
+.signup-header p {
+  font-size: 14px;
+  color: #8c6b57;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d9c1a5;
+  font-size: 14px;
+  outline: none;
+}
+
+.signup-form input:focus {
+  border-color: #a64b2a;
+}
+
+/* Button */
+.btn {
+  background: #a64b2a;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #8c3b1f;
+}
+
+/* Toggle text */
+.toggle-text {
+  font-size: 13px;
+  color: #8c6b57;
+}
+
+.toggle-text a {
+  color: #a64b2a;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.no-link-style {
+  color: inherit;      /* keeps the color same as surrounding text */
+  text-decoration: none; /* removes the underline */
+}
+
+
+
+

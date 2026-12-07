@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="img/logofav.png" type="image/png">
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About</title>
+    <link rel="stylesheet" href="css/about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+    <header class="main-header">
+  <div class="nav-container">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="#">Coffee<span>Hub</span></a>
+    </div>
+
+    <!-- NAV -->
+    <nav class="navbar" id="navbar">
+      <ul class="nav-menu">
+
+        <li class="dropdown">
+          <a href="#">Home</a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html">Home One</a></li>
+            <li><a href="home-alt.html">Home Two</a></li>
+          </ul>
+        </li>
+
+        <li><a href="about.html" class="active">About</a></li>
+
+<li class="dropdown">
+          <a href="#">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="services.html">Service</a></li>
+            <li><a href="service-details.html">Services-details</a></li>
+          </ul>
+        </li>
+
+<li class="dropdown">
+          <a href="#">Blog</a>
+          <ul class="dropdown-menu">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog-details</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Dashboard</a>
+          <ul class="dropdown-menu">
+            <li><a href="user-dashboard.html">User</a></li>
+            <li><a href="admin-dashboard.html">Admin</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="contact.html">Contact</a></li>
+
+        <!-- BUTTON -->
+        <li>
+          <a href="login.html" class="nav-btn">Login</a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+<script>
+const hamburger = document.getElementById("hamburger");
+const navbar = document.querySelector(".navbar");
+
+hamburger.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+
+document.querySelectorAll(".dropdown > a").forEach(item => {
+
+    item.addEventListener("click", function(e){
+
+        if(window.innerWidth <= 768){
+            e.preventDefault();
+            this.parentElement.classList.toggle("active");
+        }
+
+    });
+
+});
+
+</script>
+
+
+
+<!-- ===================Banner======================== -->
+
+<section class="about-banner">
+  <div class="overlay"></div>
+
+  <div class="banner-content">
+    
+    <h1>About Us</h1>
+    <span class="since">✻ SINCE 2000 ✻</span>
+  </div>
+</section>
+
+<!-- ==================image================== -->
+ <section class="about-section">
+  <div class="about-overlay"></div>
+
+  <div class="about-container">
+    <!-- LEFT IMAGE -->
+    <div class="about-image">
+      
+      <img src="img/about2.jpeg" alt="Coffee About">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="about-content">
+      <span class="intro-line"></span>
+      <h3 class="intro-title">INTRO</h3>
+
+      <p class="slide-text">
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+      </p>
+
+      <p class="slide-text delay">
+        Meh synth Schlitz, tempor duis single-origin coffee ea next level
+        ethnic fingerstache fanny pack nostrud. Photo booth anim 8-bit
+        hella, PBR 3 wolf moon beard Helvetica.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- =============founder=============== -->
+ <section class="founder-section">
+  <div class="founder-overlay"></div>
+
+  <div class="founder-container">
+    <!-- LEFT CONTENT -->
+    <div class="founder-content">
+      <span class="line"></span>
+      <h3 class="founder-subtitle">OUR FOUNDER</h3>
+
+      <p class="founder-text">
+        Exerciation photo booth stumptown tote bag Banksy, elit small
+        batch freegan sed. Craft beer elit seitan exercitation, photo
+        booth et 8-bit kale chips proident chillwave deep v laborum.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+      </p>
+
+      <p class="founder-text delay">
+        Meh synth Schlitz, tempor duis single-origin coffee ea next level
+        ethnic fingerstache fanny pack nostrud. Photo booth anim 8-bit
+        hella, PBR 3 wolf moon beard Helvetica.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+      </p>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="founder-image">
+      <img src="img/home2 banner.jpeg" alt="Founder">
+      <h2 class="image-title">DELIGHTFUL<br>EXPERIENCE</h2>
+    </div>
+  </div>
+  
+</section>
+
+<!-- ===============menu================== -->
+ 
+<section class="menus">
+  <h2 class="menus-title">MENUS</h2>
+
+  <div class="menus-grid">
+
+    <!-- COFFEE -->
+    <div class="menu-card">
+      <img src="img/menu3.jpeg" alt="Coffee">
+
+      <div class="menu-border"></div>
+
+      <div class="menu-content center">
+        <i class="fa-solid fa-mug-hot"></i>
+        <h3>COFFEE</h3>
+        <p>
+          
+Coffee
+Cras chinwag brown bread Eaton cracking goal so I said a load of old tosh baking cakes, geeza arse it’s your round grub sloshed burke, my good sir chancer he legged it he lost his bottle pear shaped bugger all mate.
+        </p>
+      </div>
+    </div>
+
+    <!-- BAKERY -->
+    <div class="menu-card">
+      <img src="img/menu2.jpeg" alt="Bakery">
+
+      
+      <div class="menu-border"></div>
+
+      <div class="menu-content center">
+        <i class="fa-solid fa-bread-slice"></i>
+        <h3>BAKERY</h3>
+        <p>Cras chinwag brown bread Eaton cracking goal so I said a load of old tosh baking cakes, geeza arse it’s your round grub sloshed burke, my good sir chancer he legged it he lost his bottle pear shaped bugger all mate.</p>
+      </div>
+    </div>
+
+    <!-- BREAKFAST -->
+    <div class="menu-card">
+      <img src="img/menu1.jpeg" alt="Breakfast">
+
+      <div class="menu-border"></div>
+
+      <div class="menu-content center">
+        <i class="fa-solid fa-utensils"></i>
+        <h3>BREAKFAST</h3>
+        <p>Cras chinwag brown bread Eaton cracking goal so I said a load of old tosh baking cakes, geeza arse it’s your round grub sloshed burke, my good sir chancer he legged it he lost his bottle pear shaped bugger all mate.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =====================History====================== -->
+
+<section class="history-section">
+  <div class="history-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="history-content">
+      <h2 class="history-title">HISTORY</h2>
+      <p class="history-text">
+        Craft beer elit seitan exercitation, photo booth et 8-bit kale chips
+        proident chillwave deep v laborum. Aliquip veniam delectus, Marfa
+        eiusmod Pinterest in do umami readymade swag.
+        Exerciation photo booth stumptown tote bag Banksy, elit small batch
+        freegan sed. Craft beer elit seitan exercitation, photo booth et
+        8-bit kale chips proident chillwave deep v laborum.
+      </p>
+      <span class="history-sign">John Appleyard</span>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="history-image">
+      <img src="img/home2 banner3.jpeg"
+           alt="Cafe Interior">
+    </div>
+
+    <!-- BADGE -->
+    <div class="history-badge">
+        
+      <span class="small">since</span>
+      <h3>1997</h3>
+    </div>
+
+  </div>
+</section>
+<!-- ==============footer============ -->
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<section class="footer-info">
+  <div class="footer-box">
+
+    <!-- Opening Hours -->
+    <div class="info-item">
+      <i class="fa-solid fa-phone-volume"></i>
+      <div class="info-text">
+        <h4>Opening Hours</h4>
+        <p>11.30AM – 2.30PM</p>
+      </div>
+    </div>
+
+    <!-- Location -->
+    <div class="info-item">
+      <i class="fa-regular fa-compass"></i>
+      <div class="info-text">
+        <h4>Location</h4>
+        <p>Lake House, 13 Hanway<br>Square, London, England</p>
+      </div>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="info-item social">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-yelp"></i></a>
+    </div>
+
+  </div>
+
+  <!-- ===========================footer===================== -->
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3>OPENING HOURS</h3>
+            <ul class="hours-list">
+                <li><span>MONDAY</span> <span class="closed">CLOSED</span></li>
+                <li><span>TUESDAY</span> <span>9:00 - 22:00</span></li>
+                <li><span>WEDNESDAY</span> <span>9:00 - 22:00</span></li>
+                <li><span>THURSDAY</span> <span>9:00 - 22:00</span></li>
+                <li><span>FRIDAY *</span> <span>9:00 - 1:00</span></li>
+                <li><span>SATURDAY *</span> <span>12:00 - 01:00</span></li>
+                <li><span>SUNDAY</span> <span>9:00 - 22:00</span></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>LATEST POSTS</h3>
+            <div class="footer-post">
+                <a href="#">EXPAND YOUR MIND, CHANGE EVERYTHING</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+            <div class="footer-post">
+                <a href="#">PLACES TO GET LOST</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+            <div class="footer-post">
+                <a href="#">LEWIS HOWES</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+            <div class="footer-post">
+                <a href="#">ELEVATE YOUR EXPECTATIONS</a>
+                <span class="post-date">14.02.2017</span>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>CONTACT US</h3>
+            <p class="contact-link">barista@qodeinteractive.com</p>
+            <p>1-444-123-4559</p>
+            <p>Raymond Boulevard 224, <br> New York</p>
+            
+            <h3 class="newsletter-title">THE LAST STANDARD POST</h3>
+            <div class="footer-newsletter">
+                <input type="email" placeholder="Your E-Mail">
+                <button type="submit">➤</button>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>OTHER LOCATIONS</h3>
+            <div class="location-item">
+                <h4>BARISTA COFFEE SHOP</h4>
+                <p>2606 Saints Alley <br> Tampa, FL 33602</p>
+            </div>
+            <div class="location-item">
+                <h4>BARISTA CAFE</h4>
+                <p>3497 Watson Street <br> Camden, NJ 08102</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="copyright">©Coffee Hub</div>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a> <a href="#"><i class="fa-brands fa-twitter"></i></a> <a href="#"><i class="fa-brands fa-facebook-f"></i></a> <a href="#"><i class="fa-brands fa-linkedin-in"></i></a> <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>  </div>
+        <div class="date-stamp">2026 All Rights Reserved</div>
+    </div>
+
+
+</footer>
+
+
+
+
+
+
+    </body>
+</html>

@@ -1,0 +1,374 @@
+:root {
+    --coffee-brown: #6F4E37;
+    --dark-brown: #3C2A21;
+    --cream: #FAF9F6;
+    --white: #ffffff;
+    --text: #333;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+/* Layout Containers */
+.container { display: flex; width: 100%; }
+
+/* Sidebar Styling */
+.sidebar {
+    width: 260px;
+    background: var(--dark-brown);
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.sidebar-logo { color: var(--white); font-size: 24px; font-weight: bold; margin-bottom: 40px; text-align: center; }
+
+.nav-menu { flex-grow: 1; }
+.nav-item {
+    display: block;
+    color: #bfa696;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.2s;
+}
+.nav-item:hover, .nav-item.active { background: var(--coffee-brown); color: white; }
+
+.logout-btn {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Main Content */
+.main-content { flex-grow: 1; padding: 30px; }
+.content-header { margin-bottom: 30px; }
+
+/* The Grid System */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on desktop */
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card h3 { margin-bottom: 15px; color: var(--dark-brown); font-size: 18px; }
+
+/* Animations */
+.animate-fade {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s forwards;
+}
+
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+.delay-5 { animation-delay: 0.5s; }
+
+/* RESPONSIVE BREAKPOINTS */
+.mobile-header { display: none; }
+
+@media (max-width: 1024px) {
+    .dashboard-grid { grid-template-columns: repeat(2, 1fr); } /* 2 columns on tablets */
+}
+
+@media (max-width: 768px) {
+    .mobile-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: var(--dark-brown);
+        color: white;
+        padding: 15px 20px;
+        position: sticky;
+        top: 0;
+        z-index: 1001;
+    }
+
+    .sidebar {
+        position: fixed;
+        left: -260px; /* Hidden off-screen */
+        z-index: 1000;
+    }
+
+    .sidebar.active { left: 0; }
+
+    .main-content { padding: 20px; width: 100%; }
+
+    .dashboard-grid { grid-template-columns: 1fr; } /* 1 column on mobile */
+    
+    .hamburger-btn { background: none; border: none; color: white; font-size: 24px; cursor: pointer; }
+}
+
+/* Badge & Labels */
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.active-badge { background: #e6fffa; color: #38b2ac; }
+
+/* Reorder Section */
+.reorder-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.action-btn.sm { padding: 5px 10px; font-size: 12px; }
+
+/* Badge Icons */
+.badge-row {
+    display: flex;
+    gap: 15px;
+    font-size: 24px;
+    color: var(--coffee-brown);
+    margin-top: 10px;
+}
+
+/* Referral Input */
+.referral-input {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border: 1px dashed var(--white);
+    background: rgba(255,255,255,0.2);
+    color: var(--white);
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* Specialized Card Colors */
+.promo-card-blue {
+    background: #2c5282 !important;
+    color: white !important;
+}
+.promo-card-blue h3 { color: white !important; }
+
+.support-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--coffee-brown);
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+/* Grid Persistence */
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr; /* Ensures all 11 sections stack nicely on mobile */
+    }
+}
+
+/* Remove underline for links */
+.no-link-style {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bgFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive */
+@media(max-width: 480px) {
+  .login-card {
+    padding: 25px 15px;
+  }
+
+  .login-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .login-form input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+
+/* ========================= */
+
+/* ===========================
+   Light Theme Variables
+   =========================== */
+:root {
+  --bg: #FAF9F6;           /* page background */
+  --text: #333;            /* normal text */
+  --card-bg: #fff;         /* card background */
+  --sidebar-bg: #3C2A21;   /* sidebar background */
+  --primary: #6F4E37;      /* coffee brown */
+  --secondary: #d9534f;    /* logout button */
+  --link: #6F4E37;         /* nav links */
+}
+
+/* ===========================
+   Dark Theme Variables
+   =========================== */
+body.dark-theme {
+  --bg: #1E1E1E;
+  --text: #EEE;
+  --card-bg: #2C2C2C;
+  --sidebar-bg: #2B1E1E;
+  --primary: #6F4E37;      /* same coffee brown */
+  --secondary: #d9534f;
+  --link: #fff;             /* nav links in dark mode */
+}
+
+/* ===========================
+   General Sidebar Layout
+=========================== */
+.sidebar {
+    width: 260px;
+    background: var(--sidebar-bg);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    transition: background 0.3s, color 0.3s;
+    position: sticky;
+    top: 0;
+}
+
+.sidebar-logo { 
+    color: #fff; 
+    font-size: 24px; 
+    font-weight: bold; 
+    margin-bottom: 40px; 
+    text-align: center; 
+}
+
+.nav-menu { flex-grow: 1; }
+
+.nav-item {
+    display: block;
+    color: var(--link);
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.2s;
+}
+
+.nav-item:hover, .nav-item.active {
+    background-color: var(--primary);
+    color: var(--card-bg);
+}
+
+/* ===========================
+   Sidebar Bottom (Dark Mode + Logout)
+=========================== */
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto; /* pushes to bottom */
+}
+
+.theme-toggle {
+    background-color: var(--card-bg);
+    color: var(--text);
+    border: 1px solid var(--primary);
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.theme-toggle i {
+    font-size: 16px;
+}
+
+/* ===========================
+   Logout Button
+=========================== */
+.logout-btn {
+    background-color: var(--secondary);
+    color: var(--card-bg);
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+/* ===========================
+   Dark Theme
+=========================== */
+body.dark-theme {
+    --bg: #1E1E1E;
+    --text: #EEE;
+    --card-bg: #2C2C2C;
+    --sidebar-bg: #2B1E1E;
+    --primary: #6F4E37;
+    --secondary: #d9534f;
+    --link: #fff;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar and cards inherit theme colors */
+.sidebar { background-color: var(--sidebar-bg); color: var(--text); }
+.card { background-color: #fff; color: #000; }
+a.nav-item, .support-link { color: var(--link); transition: color 0.3s; }
+a.nav-item:hover, .nav-item.active { background-color: var(--primary); color: var(--card-bg); }
+
+/* ===========================
+   Responsive tweaks
+=========================== */
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        left: -260px;
+        z-index: 1000;
+    }
+    .sidebar.active { left: 0; }
+
+    .sidebar-bottom { margin-top: auto; }
+
+    .hamburger-btn { background: none; border: none; color: white; font-size: 24px; cursor: pointer; }
+}
